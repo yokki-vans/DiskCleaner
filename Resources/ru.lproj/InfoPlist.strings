@@ -1,0 +1,4 @@
+"NSAppleEventsUsageDescription" = "Нужно, чтобы очистить Корзину через Finder по вашей команде.";
+"NSDocumentsFolderUsageDescription" = "Поиск папок сборки (node_modules, build) в ваших проектах.";
+"NSDesktopFolderUsageDescription" = "Поиск папок сборки и анализ занятого места.";
+"NSDownloadsFolderUsageDescription" = "Поиск крупных и старых файлов в Загрузках.";

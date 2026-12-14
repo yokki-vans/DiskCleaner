@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>DiskCleaner</string>
+    <key>CFBundleDisplayName</key><string>DiskCleaner</string>
+    <key>CFBundleIdentifier</key><string>local.diskcleaner.app</string>
+    <key>CFBundleExecutable</key><string>DiskCleaner</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key><array><string>en</string><string>ru</string></array>
+    <key>NSAppleEventsUsageDescription</key><string>DiskCleaner uses Finder to empty the Trash when you ask.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>DiskCleaner scans Documents for build folders such as node_modules.</string>
+    <key>NSDesktopFolderUsageDescription</key><string>DiskCleaner scans the Desktop for build folders and reports their disk usage.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>DiskCleaner scans Downloads for large and old files.</string>
+</dict>
+</plist>
